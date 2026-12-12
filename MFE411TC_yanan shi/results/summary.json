@@ -1,0 +1,122 @@
+{
+  "data_summary": {
+    "raw_rows": 2798,
+    "duplicate_rows_removed": 242,
+    "analysis_rows": 2556,
+    "input_features": 22,
+    "constant_columns_removed": [
+      "TFT grinding times"
+    ],
+    "positive_cases": 699,
+    "positive_rate": 0.2734741784037559,
+    "missing_values": 0
+  },
+  "train_rows": 2045,
+  "test_rows": 511,
+  "metrics": [
+    {
+      "model": "Prevalence baseline",
+      "accuracy": 0.726027397260274,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.1525337667492421,
+      "tn": 371,
+      "fp": 0,
+      "fn": 140,
+      "tp": 0
+    },
+    {
+      "model": "Logistic regression",
+      "accuracy": 0.9471624266144814,
+      "precision": 0.8791946308724832,
+      "recall": 0.9357142857142857,
+      "f1": 0.9065743944636678,
+      "roc_auc": 0.9658644589911436,
+      "pr_auc": 0.9432477269293232,
+      "tn": 353,
+      "fp": 18,
+      "fn": 9,
+      "tp": 131
+    },
+    {
+      "model": "Gaussian naive Bayes",
+      "accuracy": 0.639921722113503,
+      "precision": 0.4197080291970803,
+      "recall": 0.8214285714285714,
+      "f1": 0.5555555555555556,
+      "roc_auc": 0.8097612629957643,
+      "pr_auc": 0.7381254083089074,
+      "tn": 212,
+      "fp": 159,
+      "fn": 25,
+      "tp": 115
+    },
+    {
+      "model": "Random forest",
+      "accuracy": 0.9823874755381604,
+      "precision": 1.0,
+      "recall": 0.9357142857142857,
+      "f1": 0.966789667896679,
+      "roc_auc": 1.0,
+      "pr_auc": 1.0,
+      "tn": 371,
+      "fp": 0,
+      "fn": 9,
+      "tp": 131
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "Times of using TFT-B grinding disk",
+      "mean_auc_drop": 0.047501925298421246,
+      "std_auc_drop": 0.009110928091349408
+    },
+    {
+      "feature": "Use times of CF2-B grinding disc",
+      "mean_auc_drop": 0.04106661532537542,
+      "std_auc_drop": 0.0035794114544969477
+    },
+    {
+      "feature": "CF2 grinding press-in volume",
+      "mean_auc_drop": 0.007474971120523685,
+      "std_auc_drop": 0.0008902683783784407
+    },
+    {
+      "feature": "Times of using TFT-A grinding disk",
+      "mean_auc_drop": 0.001357335386984987,
+      "std_auc_drop": 0.00043104761604232246
+    },
+    {
+      "feature": "Use times of CF2-A grinding disc",
+      "mean_auc_drop": 0.0009433962264150803,
+      "std_auc_drop": 0.0007469066130639381
+    },
+    {
+      "feature": "TFT grinding pressure",
+      "mean_auc_drop": 0.00015883711975356318,
+      "std_auc_drop": 3.4373452197456195e-05
+    },
+    {
+      "feature": "Downwind knife 4 pressure",
+      "mean_auc_drop": 9.385829803618129e-05,
+      "std_auc_drop": 2.0278566069439567e-05
+    },
+    {
+      "feature": "Down water knife 2 Pressure",
+      "mean_auc_drop": 7.701193685021035e-05,
+      "std_auc_drop": 2.3579993673282934e-05
+    },
+    {
+      "feature": "CF2 grinding length compensation value",
+      "mean_auc_drop": 6.0165575664225535e-05,
+      "std_auc_drop": 2.4424556134687295e-05
+    },
+    {
+      "feature": "Inlet downwind knife pressure",
+      "mean_auc_drop": 4.813246053141096e-05,
+      "std_auc_drop": 2.1525490734487285e-05
+    }
+  ]
+}
